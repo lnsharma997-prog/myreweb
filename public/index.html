@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Randhir Enterprises — Solar & Electrical Solutions, Lucknow</title>
+    <meta name="description" content="Randhir Enterprises provides end-to-end solar panel installation and electrical equipment supply in Lucknow and surrounding areas." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ===== TOPBAR ===== -->
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span>&#9728; Lucknow's Leading Solar & Electrical Solutions Provider</span>
+        <a href="tel:+919305927330" class="topbar-phone">&#9742; +91 93059 27330</a>
+      </div>
+    </div>
+
+    <!-- ===== NAV ===== -->
+    <nav class="nav" id="nav">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo">
+          <div class="logo-icon">RE</div>
+          <div class="logo-text">
+            <span class="logo-main">Randhir Enterprises</span>
+            <span class="logo-sub">Solar & Electrical Solutions</span>
+          </div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#areas">Service Area</a></li>
+          <li><a href="tel:+919305927330" class="nav-phone">+91 93059 27330</a></li>
+          <li><a href="#contact" class="nav-cta">Free Consultation</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="nav-mobile" id="navMobile">
+        <a href="#services" onclick="toggleMenu()">Services</a>
+        <a href="#why-us" onclick="toggleMenu()">Why Us</a>
+        <a href="#areas" onclick="toggleMenu()">Service Area</a>
+        <a href="tel:+919305927330" onclick="toggleMenu()" class="mobile-phone">&#9742; +91 93059 27330</a>
+        <a href="#contact" onclick="toggleMenu()" class="mobile-cta">Get Free Consultation</a>
+      </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <!-- Background: real solar panel rooftop image -->
+      <div class="hero-bg-img"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-inner">
+        <!-- LEFT: content -->
+        <div class="hero-content">
+          <div class="hero-tag">&#9733; Lucknow's Trusted Energy Partner</div>
+          <h1 class="hero-headline">
+            Solar Panel<br/>Installation<br/>
+            <span class="hero-accent">Company in Lucknow</span>
+          </h1>
+          <p class="hero-sub">
+            End-to-end solar installation for homes, offices, schools &amp; industries.
+            Complete electrical &amp; mechanical equipment supply across Uttar Pradesh.
+          </p>
+
+          <!-- Trust badges -->
+          <div class="trust-badges">
+            <div class="badge"><span class="badge-icon">&#11088;</span> 100+ Projects Delivered</div>
+            <div class="badge"><span class="badge-icon">&#128737;</span> 25 Yr Warranty</div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary">Get Free Consultation &rarr;</a>
+          </div>
+        </div>
+
+        <!-- RIGHT: floating solar panel image -->
+        <div class="hero-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80"
+            alt="Solar panels installation"
+            class="hero-panel-img"
+            loading="eager"
+          />
+          <!-- Floating stat cards -->
+          <div class="stat-card stat-card-1">
+            <span class="stat-num">100+</span>
+            <span class="stat-label">Projects Done</span>
+          </div>
+          <div class="stat-card stat-card-2">
+            <span class="stat-num">25yr</span>
+            <span class="stat-label">Panel Warranty</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll hint -->
+      <div class="hero-scroll">
+        <div class="scroll-dot"></div>
+        <span>scroll down</span>
+      </div>
+    </section>
+
+    <!-- ===== TRUST STRIP ===== -->
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item reveal">
+          <div class="trust-icon">&#127775;</div>
+          <div>
+            <p class="trust-num">10+ Years</p>
+            <p class="trust-label">Industry Experience</p>
+          </div>
+        </div>
+        <div class="trust-item reveal">
+          <div class="trust-icon">&#9881;</div>
+          <div>
+            <p class="trust-num">End-to-End</p>
+            <p class="trust-label">Installation Services</p>
+          </div>
+        </div>
+        <div class="trust-item reveal">
+          <div class="trust-icon">&#9889;</div>
+          <div>
+            <p class="trust-num">Net Metering</p>
+            <p class="trust-label">Support Included</p>
+          </div>
+        </div>
+        <div class="trust-item reveal">
+          <div class="trust-icon">&#127941;</div>
+          <div>
+            <p class="trust-num">Tier-1 Panels</p>
+            <p class="trust-label">Certified Quality</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">What We Offer</p>
+          <h2 class="section-title">Complete Energy &amp; Electrical Solutions</h2>
+          <p class="section-desc">From a single rooftop to an entire industrial campus — we design, supply, install and maintain.</p>
+        </div>
+        <div class="services-grid">
+
+          <div class="service-card reveal">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=500&q=75" alt="Residential solar" loading="lazy"/>
+            </div>
+            <div class="service-body">
+              <div class="service-icon">&#127968;</div>
+              <h3>Residential Solar</h3>
+              <p>Custom rooftop solar systems for homes of all sizes. Reduce your electricity bill from day one and achieve energy independence.</p>
+              <a href="#contact" class="service-link">Get Quote &rarr;</a>
+            </div>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=500&q=75" alt="Commercial solar" loading="lazy"/>
+            </div>
+            <div class="service-body">
+              <div class="service-icon">&#127970;</div>
+              <h3>Commercial Solar</h3>
+              <p>High-capacity solar solutions for offices, retail spaces and commercial complexes. Scalable systems built for business demands.</p>
+              <a href="#contact" class="service-link">Get Quote &rarr;</a>
+            </div>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=500&q=75" alt="Industrial solar" loading="lazy"/>
+            </div>
+            <div class="service-body">
+              <div class="service-icon">&#9881;</div>
+              <h3>Industrial Solar</h3>
+              <p>Large-scale solar plants for factories and industrial units. Engineered for maximum output and ROI with long-term performance.</p>
+              <a href="#contact" class="service-link">Get Quote &rarr;</a>
+            </div>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?w=500&q=75" alt="Institutional solar" loading="lazy"/>
+            </div>
+            <div class="service-body">
+              <div class="service-icon">&#127979;</div>
+              <h3>Institutional Solar</h3>
+              <p>Purpose-built solar installations for schools, colleges and government buildings. Reliable power with minimal maintenance.</p>
+              <a href="#contact" class="service-link">Get Quote &rarr;</a>
+            </div>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=75" alt="Electrical equipment" loading="lazy"/>
+            </div>
+            <div class="service-body">
+              <div class="service-icon">&#9889;</div>
+              <h3>Electrical Equipment Supply</h3>
+              <p>Authorised supplier of switchgear, cables, transformers, panels and all electrical infrastructure for buildings and industries.</p>
+              <a href="#contact" class="service-link">Get Quote &rarr;</a>
+            </div>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=500&q=75" alt="Mechanical equipment" loading="lazy"/>
+            </div>
+            <div class="service-body">
+              <div class="service-icon">&#128295;</div>
+              <h3>Mechanical Equipment Supply</h3>
+              <p>Industrial-grade mechanical components, pumps, motors and HVAC equipment. Quality-certified supply with fast delivery.</p>
+              <a href="#contact" class="service-link">Get Quote &rarr;</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY US ===== -->
+    <section class="section why-us" id="why-us">
+      <div class="container why-inner">
+        <div class="why-img-col reveal">
+          <img
+            src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=700&q=80"
+            alt="Solar installation team"
+            class="why-img"
+            loading="lazy"
+          />
+          <div class="why-img-badge">
+            <span class="why-badge-num">10+</span>
+            <span class="why-badge-text">Years of Trust</span>
+          </div>
+        </div>
+        <div class="why-content-col">
+          <p class="section-eyebrow">Why Choose Us</p>
+          <h2 class="section-title" style="text-align:left">Built on Trust.<br/>Powered by Expertise.</h2>
+          <div class="why-list">
+            <div class="why-item reveal">
+              <div class="why-icon">&#10003;</div>
+              <div>
+                <h3>End-to-End Support</h3>
+                <p>Site survey, design, approvals, installation, net metering and after-sales — one partner for the entire journey.</p>
+              </div>
+            </div>
+            <div class="why-item reveal">
+              <div class="why-icon">&#10003;</div>
+              <div>
+                <h3>Local Expertise</h3>
+                <p>Headquartered in Lucknow with deep knowledge of local grid conditions, UPPCL regulations and regional requirements.</p>
+              </div>
+            </div>
+            <div class="why-item reveal">
+              <div class="why-icon">&#10003;</div>
+              <div>
+                <h3>Quality Assured</h3>
+                <p>Certified tier-1 solar panels and electrical equipment — backed by manufacturer warranties and our service guarantee.</p>
+              </div>
+            </div>
+            <div class="why-item reveal">
+              <div class="why-icon">&#10003;</div>
+              <div>
+                <h3>Subsidy Assistance</h3>
+                <p>We guide you through PM Surya Ghar and state subsidy schemes — every rupee of benefit, zero paperwork stress.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary" style="margin-top:32px;display:inline-block">Book Free Site Visit &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AREAS ===== -->
+    <section class="section areas" id="areas">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Where We Operate</p>
+          <h2 class="section-title">Serving Lucknow &amp; Beyond</h2>
+          <p class="section-desc">Headquartered in Lucknow, we serve clients across central and eastern Uttar Pradesh.</p>
+        </div>
+        <div class="hq-wrap reveal">
+          <div class="hq-card">
+            <div class="hq-map-icon">&#128205;</div>
+            <div class="hq-text">
+              <p class="hq-label">Headquarters &amp; Primary Service Area</p>
+              <p class="hq-city">Lucknow, Uttar Pradesh</p>
+              <p class="hq-note">We evaluate all project enquiries across Uttar Pradesh and neighbouring states.</p>
+            </div>
+            <span class="hq-badge">HQ</span>
+          </div>
+        </div>
+        <p class="areas-note">Not sure if we cover your location? <a href="#contact">Contact us</a> and we'll get back within 24 hours.</p>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-left reveal">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 class="section-title" style="text-align:left;color:#fff">Start with a<br/><span style="color:var(--amber)">Free Consultation.</span></h2>
+          <p class="contact-promise">Leave your details and our team will call you within 24 hours to understand your requirements and schedule a free site visit — no obligation.</p>
+          <div class="contact-info">
+            <a href="tel:+919305927330" class="contact-phone-link">
+              <div class="contact-phone-icon">&#9742;</div>
+              <div>
+                <p class="contact-phone-label">Call us directly</p>
+                <p class="contact-phone-num">+91 93059 27330</p>
+              </div>
+            </a>
+            <div class="contact-loc">
+              <div class="contact-phone-icon">&#128205;</div>
+              <div>
+                <p class="contact-phone-label">Headquarters</p>
+                <p class="contact-phone-num">Lucknow, Uttar Pradesh</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right reveal">
+          <div class="contact-form-card">
+            <h3 class="form-title">Request a Free Consultation</h3>
+            <p class="form-sub">We'll call you within 24 hours.</p>
+            <form class="contact-form" id="contactForm" onsubmit="submitForm(event)">
+              <div class="form-group">
+                <label for="name">Your Name / Company Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name or company" required />
+              </div>
+              <div class="form-group">
+                <label for="mobile">Mobile Number</label>
+                <input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile number" pattern="[6-9][0-9]{9}" required />
+              </div>
+              <button type="submit" class="btn-primary btn-full" id="submitBtn">
+                <span id="btnText">Request Free Consultation &rarr;</span>
+                <span id="btnLoading" style="display:none">Sending...</span>
+              </button>
+            </form>
+            <div class="thank-you" id="thankYou" style="display:none">
+              <div class="ty-icon">&#10003;</div>
+              <h3>Thank you!</h3>
+              <p>We'll call you within 24 hours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="footer-logo">
+            <div class="logo-icon logo-icon-sm">RE</div>
+            <div>
+              <span class="logo-main" style="color:#fff">Randhir Enterprises</span>
+              <span class="logo-sub" style="color:var(--amber);display:block">Solar &amp; Electrical Solutions</span>
+            </div>
+          </div>
+          <p class="footer-desc">End-to-end solar installation and electrical equipment supply across Uttar Pradesh. Trusted by 300+ clients.</p>
+        </div>
+        <div class="footer-right">
+          <p class="footer-contact-label">Contact Us</p>
+          <a href="tel:+919305927330" class="footer-phone">+91 93059 27330</a>
+          <p class="footer-addr">Lucknow, Uttar Pradesh</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Randhir Enterprises. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Floating CTA (mobile) -->
+    <a href="tel:+919305927330" class="float-call" aria-label="Call us">&#9742;</a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
