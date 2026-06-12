@@ -199,7 +199,7 @@ img { display: block; max-width: 100%; }
 }
 .hero-accent { color: var(--amber); }
 .hero-sub {
-  font-size: 1.05rem; color: var(--text-mid); font-weight: 400;
+  font-size: 1.05rem; color: #000000; font-weight: 400;
   line-height: 1.75; margin-bottom: 32px; max-width: 480px;
 }
 
